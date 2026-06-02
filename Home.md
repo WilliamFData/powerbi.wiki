@@ -16,7 +16,7 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 ### Dim_Geography
 - TBC
 
-### Dim_Weather
+### Fact_Weather
 - TBC
 
 - The Date Dimension is marked as the **Date Table**
