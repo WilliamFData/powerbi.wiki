@@ -10,7 +10,7 @@
    - [Dim_Date_Period](Data-Dictionary#dim_date_period)
 - [DAX Library](DAX-Library)
 - [SQL Library](SQL-Library)
-- [Python Library]
+- [Python Library](Python-Library)
 - [Example Model Usage](Example-Model-Usage)
 
 ## 📈 Power BI Showcases
