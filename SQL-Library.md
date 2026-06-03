@@ -16,3 +16,13 @@ where 1=1
 QUALIFY ROW_NUMBER() over (PARTITION BY b.site_name order by distance_km) = 1
 
 ```
+
+## General Functions
+
+### Calculate the similarity between two strings
+
+```sql
+SELECT
+  JAROWINKLER_SIMILARITY('string1', 'string2') AS jaro_score,
+  EDITDISTANCE('string1', 'string2') AS edit_dist
+```
