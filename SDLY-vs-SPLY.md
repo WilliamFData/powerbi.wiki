@@ -13,6 +13,7 @@ The same is true when comparing metrics at a week granularity:
 The SAMEPERIODLASTYEAR() function includes dates from two separate weeks.
 
 The below DAX formula aims at correcting the above issues:
+
 `
 Sales LY Adjusted = 
     SWITCH(TRUE()
