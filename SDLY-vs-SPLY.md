@@ -14,7 +14,7 @@ The SAMEPERIODLASTYEAR() function includes dates from two separate weeks.
 
 The below DAX formula aims at correcting the above issues:
 
-`
+```dax
 Sales LY Adjusted = 
     SWITCH(TRUE()
         , HASONEVALUE(dim_date[DATE]), [Sales SDLY]
@@ -22,4 +22,4 @@ Sales LY Adjusted =
         , HASONEVALUE(dim_date[START_OF_WEEK]), [Sales SWLY]
         , [Sales LY]
     )
-`
+```
