@@ -6,6 +6,6 @@ Welcome to the Python Library!
 
 Available upon request
 
-### Retrieve google information using the Google Places API
+### Retrieve google information using the Google Places API (Matches on address)
 
 Available upon request
