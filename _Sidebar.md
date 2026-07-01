@@ -14,5 +14,6 @@
 - [Example Model Usage](Example-Model-Usage)
 
 ## 📈 Power BI Showcases
+- [Cascading Date Filters]
 - [SDLY vs SPLY](SDLY-vs-SPLY)
 - [Using Figma for Power BI templates](Using-Figma-for-Power-BI-templates)
