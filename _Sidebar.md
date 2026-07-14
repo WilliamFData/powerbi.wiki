@@ -19,5 +19,5 @@
 - [Using Figma for Power BI templates](Using-Figma-for-Power-BI-templates)
 - [Power BI Versioning](Power-BI-Versioning)
 
-## 📈 Paginated Reporting
+## 🖨️ Paginated Reporting
 - [Paginated Reporting](Paginated-Reporting)
