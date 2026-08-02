@@ -12,7 +12,7 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 ### Dim_Date_Period
 - Parent of Dim_Date
 - Used for defaults in Power BI
-- Simplifies time intelligence (MTD, YTD, FYTD, etc.)
+- Simplifies the selection of time intelligence (MTD, YTD, FYTD, etc.)
 
 ### Dim_Geography
 - TBC
