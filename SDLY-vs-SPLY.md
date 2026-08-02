@@ -1,6 +1,6 @@
-The SAMEPERIODLASTYEAR() Power BI function is great for comparing data at a month or annual level but has limitations when comparing daily or weekly metrics.
+SDLY (Same Day Last Year) and SWLY (Same Week Last Year) are day-of-week aligned alternatives to Power BI's built-in SAMEPERIODLASTYEAR() function, which returns SPLY (Same Period Last Year) — a straight calendar-date shift of exactly one year.
 
-If the metric being analysed is affected by the day of the week then using SAMEPERIODLASTYEAR() can be misleading as it compares the same date last year instead of the same day.
+SPLY is fine for month- or year-level comparisons, where weekday alignment doesn't matter much. But for daily or weekly metrics affected by day-of-week patterns (e.g. weekend uplift in retail sales), SPLY can compare a Monday to a Sunday and produce a misleading variance. SDLY and SWLY correct for this by shifting to the same weekday (or same week-position) in the prior year, rather than the same calendar date.
 
 The example below compares Sales for 17th of Feb 2025:
 <img width="888" height="253" alt="image" src="https://github.com/user-attachments/assets/4d3f1271-e8a6-479f-8113-ce16139a501c" />
