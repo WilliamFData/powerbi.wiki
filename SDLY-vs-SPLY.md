@@ -23,3 +23,9 @@ Sales LY Adjusted =
         , [Sales LY]
     )
 ```
+
+**When to use this pattern**
+
+This adjusted approach is worth the extra complexity when day-of-week effects are material to the metric — retail and hospitality sales, foot traffic, call centre volume, anything with a strong weekly cadence. For metrics without a meaningful weekday pattern (e.g. total monthly headcount, average account balance), plain SAMEPERIODLASTYEAR() is simpler to maintain and the added precision isn't worth the extra measure complexity.
+
+It's also worth noting the trade-off: SDLY/SWLY comparisons are less standard than SPLY, so if you're building for a wider audience (execs, other analysts), a footnote or tooltip explaining why the YoY % looks different from a simple date-shift is good practice — otherwise it can look like a data quality issue rather than an intentional design choice.
