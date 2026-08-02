@@ -1,6 +1,5 @@
 # 📚 Navigation
 - [Home](Home)
-   - [Table of Contents](Home#Table-of-Contents)
    - [Dimensions](Home#Dimensions)
    - [Useful Links](Home#Useful-Links)
 
