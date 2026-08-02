@@ -5,8 +5,8 @@
 
 ## 🔍 Core Sections
 - [Data Dictionary](Data-Dictionary)
-   - [Dim_Date](Data-Dictionary#dim_date)
-   - [Dim_Date_Period](Data-Dictionary#dim_date_period)
+   - [Dim_Date](Data-Dictionary#Dim_Date)
+   - [Dim_Date_Period](Data-Dictionary#Dim_Date_Period)
 - DAX Library
 - [SQL Library](SQL-Library)
 - [Python Library](Python-Library)
