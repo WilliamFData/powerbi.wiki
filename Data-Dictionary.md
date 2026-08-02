@@ -1,3 +1,5 @@
+## Dim-Date
+
 | Column Name | Data Type | Description |
 | --- | --- | --- |
 | DATE_ID | int | Unique identifier for each date |
