@@ -25,3 +25,5 @@
 | MONTH_OFFSET | int | Number of months from a reference point |
 | YEAR_OFFSET | int | Number of years from a reference point |
 | FIN_YEAR_OFFSET | int | Number of financial years from a reference point (not nullable) |
+
+## Dim_Date_Period
