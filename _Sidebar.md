@@ -11,7 +11,7 @@
 - DAX Library
 - [SQL Library](SQL-Library)
 - [Python Library](Python-Library)
-- [Example Model Usage](Example-Model-Usage)
+- Example Model Usage
 
 ## 📈 Power BI Showcases
 - [Power BI Filtering](Power-BI-Filtering)
