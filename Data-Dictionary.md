@@ -1,4 +1,4 @@
-## Dim-Date
+## Dim_Date
 
 | Column Name | Data Type | Description |
 | --- | --- | --- |
