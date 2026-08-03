@@ -27,3 +27,9 @@
 | FIN_YEAR_OFFSET | int | Number of financial years from a reference point (not nullable) |
 
 ## Dim_Date_Period
+
+| Column Name | Data Type | Description |
+| --- | --- | --- |
+| DATE_ID | int | Foreign key to dim_date table, linking to specific dates |
+| DATE_PERIOD | string | Named time period label (e.g., Yesterday, Today, Last Week, Last Month, etc.) |
+| PERIOD_ORDER | int | Numeric ordering for sorting periods chronologically |
