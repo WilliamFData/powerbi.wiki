@@ -14,6 +14,9 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 - Used for defaults in Power BI
 - Simplifies the selection of time intelligence (MTD, YTD, FYTD, etc.)
 
+### Dim_Time
+-
+
 ### Dim_Geography
 - TBC
 
