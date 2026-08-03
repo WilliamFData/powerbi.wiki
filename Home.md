@@ -15,7 +15,7 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 - Simplifies the selection of time intelligence (MTD, YTD, FYTD, etc.)
 
 ### Dim_Time
--
+- Contains time-of-day information for time-based analysis. Provides granular time attributes from seconds to hours, with both 12-hour and 24-hour formats.
 
 ### Dim_Geography
 - TBC
