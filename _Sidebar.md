@@ -8,7 +8,7 @@
    - [Dim_Date](Data-Dictionary#Dim_Date)
    - [Dim_Date_Period](Data-Dictionary#Dim_Date_Period)
    - [Dim_Time](Data-Dictionary#Dim_Time)
-- DAX Library (Coming Soon)
+- [DAX Library](DAX-Library)
 - [Python Library](Python-Library)
 - [SQL Library](SQL-Library)
 - Example Model Usage (Coming Soon)
