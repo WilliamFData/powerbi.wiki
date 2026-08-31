@@ -41,53 +41,6 @@ IF (
 3. Calculate the measure for each site individually.
 4. Sum the results together to produce a "sum of rows" total.
 
-## Alternative Using ISINSCOPE()
-
-`ISINSCOPE()` is generally preferred for visuals because it more accurately detects the reporting level.
-
-```DAX
-Measure =
-IF (
-    ISINSCOPE ( Dim_Sites[SITE_ID] ),
-    [Measure Interim],
-    SUMX (
-        VALUES ( Dim_Sites[SITE_ID] ),
-        [Measure Interim]
-    )
-)
-```
-
-## Reusable Template
-
-```DAX
-Measure =
-IF (
-    ISINSCOPE ( <Dimension Column> ),
-    [Base Measure],
-    SUMX (
-        VALUES ( <Dimension Column> ),
-        [Base Measure]
-    )
-)
-```
-
-## Real Example
-
-```DAX
-Est Eligible in No Code =
-IF (
-    HASONEVALUE ( Fact_BottleCycler[MRF_ID] ),
-    [Est Eligible in No Code Interim],
-    SUMX (
-        SUMMARIZE (
-            Fact_BottleCycler,
-            Fact_BottleCycler[MRF_ID]
-        ),
-        [Est Eligible in No Code Interim]
-    )
-)
-```
-
 ## When to Use
 
 ✅ Ratios
