@@ -6,7 +6,7 @@ The **Microsoft Input Slicer** should be the default choice for most filtering s
 
 ### Mass Filter Visual
 
-Use the **Mass Filter** visual when users need to paste or import a large list of values from an external source (such as Excel) and filter the report based on that list.
+Use the **Mass Filter** visual when users need to paste a large list of values from an external source (such as Excel) and filter the report based on that list.
 
 ### Recommendation
 
