@@ -20,4 +20,4 @@ Use the **Mass Filter** visual when users need to paste a large list of values f
 
 
 
-Cascading Date Filters:
+## Cascading Date Filters
