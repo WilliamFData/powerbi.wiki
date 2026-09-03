@@ -20,3 +20,5 @@
 
 ## 🖨️ Paginated Reporting
 - Paginated Reporting (Coming Soon)
+
+## 🧠 AI Skills
