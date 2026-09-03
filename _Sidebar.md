@@ -22,3 +22,4 @@
 - Paginated Reporting (Coming Soon)
 
 ## 🧠 AI Skills
+- Generic Skills Template
