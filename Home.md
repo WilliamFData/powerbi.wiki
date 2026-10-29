@@ -37,3 +37,6 @@ This wiki is your central hub for best practices, reusable code snippets, and da
 - https://www.abs.gov.au/census/find-census-data/datapacks?release=2021&product=GCP&geography=SAL&header=S
 - https://github.com/HishamParol/Snowpark-bulk-loader/blob/main/snowpark_bulk_load.ipynb
 - https://online.sqlfluff.com/
+
+# Datasources
+- https://www.data.qld.gov.au/
